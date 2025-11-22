@@ -1,0 +1,37 @@
+{
+  "name": "encrypted-tarot-contract",
+  "version": "1.0.0",
+  "description": "Privacy-preserving Tarot reading smart contract using FHE concepts",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "test:coverage": "hardhat coverage",
+    "compile": "hardhat compile",
+    "deploy:local": "hardhat run scripts/deploy.js --network hardhat",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:zama": "hardhat run scripts/deploy.js --network zama",
+    "deploy:fhe:zama": "hardhat run scripts/deploy-fhe.js --network zama",
+    "deploy:fhe:sepolia": "hardhat run scripts/deploy-fhe.js --network sepolia",
+    "node": "hardhat node",
+    "clean": "hardhat clean"
+  },
+  "keywords": [
+    "tarot",
+    "fhe",
+    "encryption",
+    "privacy",
+    "zama",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "fhevm": "^0.6.2",
+    "fhevm-core-contracts": "^0.6.1"
+  }
+}
